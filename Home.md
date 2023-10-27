@@ -1,6 +1,11 @@
 # How do I TShock?
 
+<p align="center">
+<img src="https://github.com/RenderBr/TShockTutorials/assets/24498058/612024d4-4f67-4853-aa49-846a5dca5e0e" width=50% height=50%>
+
 Welcome to the TShock Community Nexus wiki page! On this wiki you can find lots of documentation and instructional guides on developing your own TShock plugins!
+</p>
+
 
 |Chapter | Page Name             | Description                                 |
 |--------|-----------------------|---------------------------------------------|
